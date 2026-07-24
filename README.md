@@ -1,64 +1,64 @@
-# Spec-Driven Development: Construye con IA sin Perder el Control
+# Spec-Driven Development: Construa com IA sem Perder o Controle
 
 **Por Bezael Pérez — [DominiCode](https://dominicode.com)**
 
-Vibe coding funciona. El problema es cuándo deja de funcionar.
+Vibe coding funciona. O problema é quando deixa de funcionar.
 
-Este repositorio tiene los **3 primeros capítulos del libro en abierto** y las plantillas listas para usar en tus proyectos.
+Este repositório tem os **3 primeiros capítulos do livro em aberto** e os templates prontos para usar nos seus projetos.
 
 ---
 
-## Leer el preview gratuito
+## Ler o preview gratuito
 
 | Capítulo | Tema |
 |---|---|
-| [Cap. 1 — Vibe coding: funciona hasta que no funciona](preview/cap-01-vibe-coding.md) | Por qué el vibe coding se rompe cuando el proyecto crece |
-| [Cap. 2 — Qué es SDD (y qué no es)](preview/cap-02-que-es-sdd.md) | La definición exacta, de dónde viene, por qué ahora |
-| [Cap. 3 — La spec como artefacto primario](preview/cap-03-spec-como-artefacto.md) | Qué tiene una spec, qué no tiene, y cómo escribirla en menos de una hora |
+| [Cap. 1 — Vibe coding: funciona até que não funciona](preview/cap-01-vibe-coding.md) | Por que o vibe coding se quebra quando o projeto cresce |
+| [Cap. 2 — O que é SDD (e o que não é)](preview/cap-02-que-e-sdd.md) | A definição exata, de onde vem, por que agora |
+| [Cap. 3 — A spec como artefato primário](preview/cap-03-spec-como-artefato.md) | O que uma spec tem, o que não tem, e como escrevê-la em menos de uma hora |
 
 ---
 
-## Consigue el libro completo
+## Adquira o livro completo
 
-Los 3 capítulos anteriores son la Parte I — El Problema.
+Os 3 capítulos anteriores são a Parte I — O Problema.
 
-El libro tiene 13 capítulos más las plantillas: las 7 fases del desarrollo con IA, cómo escribir un PRD que el agente no malinterprete, el loop de ejecución, SDD en equipo, y los 5 anti-patrones que destrozan una spec.
+O livro tem 13 capítulos mais os templates: as 7 fases do desenvolvimento com IA, como escrever um PRD que o agente não interprete errado, o loop de execução, SDD em equipe, e os 5 antipadrões que destroem uma spec.
 
 **[→ Digital (Leanpub)](https://leanpub.com/sdd-spec-driven-development) · [Físico (Amazon)](https://www.amazon.es/dp/B0GW6HN48K) · [Kindle](https://www.amazon.es/dp/B0G69MWJV6)**
 
 ---
 
-## Plantillas y recursos descargables
+## Templates e recursos para download
 
-| Archivo                                                | Para qué sirve                                                |
+| Arquivo                                                | Para que serve                                                |
 | ------------------------------------------------------ | ------------------------------------------------------------- |
-| [`plantilla-prd.md`](plantilla-prd.md)                 | Template completo de PRD con instrucciones por sección        |
-| [`constitution-template.md`](constitution-template.md) | Template de constitution con ejemplo real (Node.js + Next.js) |
-| [`checklist-calidad.md`](checklist-calidad.md)         | Checklist pre-ejecución: PRD, issues, constitution, QA        |
-| [`glosario.md`](glosario.md)                           | Todos los términos SDD explicados                             |
+| [`template-prd.md`](template-prd.md)                   | Template completo de PRD com instruções por seção             |
+| [`constitution-template.md`](constitution-template.md) | Template de constitution com exemplo real (Node.js + Next.js) |
+| [`checklist-qualidade.md`](checklist-qualidade.md)     | Checklist pré-execução: PRD, issues, constitution, QA         |
+| [`glossario.md`](glossario.md)                         | Todos os termos SDD explicados                                |
 
 ---
 
-## Cómo usarlos
+## Como usá-los
 
-**Para un proyecto nuevo:**
+**Para um projeto novo:**
 
-1. Empieza con `constitution-template.md` — captura las decisiones técnicas del proyecto
-2. Usa `plantilla-prd.md` para cada feature que vayas a construir
-3. Corre `checklist-calidad.md` antes de darle el ok al agente
+1. Comece com `constitution-template.md` — captura as decisões técnicas do projeto
+2. Use `template-prd.md` para cada feature que for construir
+3. Rode `checklist-qualidade.md` antes de dar o ok ao agente
 
-**Para un proyecto existente:**
+**Para um projeto existente:**
 
-1. Pídele al agente que genere un draft de constitution leyendo el código actual
-2. Revisa y corrige el draft
-3. Aplica `plantilla-prd.md` a las próximas features (no intentes documentar todo lo que ya existe)
+1. Peça ao agente que gere um rascunho de constitution lendo o código atual
+2. Revise e corrija o rascunho
+3. Aplique `template-prd.md` às próximas features (não tente documentar tudo o que já existe)
 
 ---
 
-## Más recursos
+## Mais recursos
 
-- Sitio: [dominicode.com](https://dominicode.com)
-- Plantilla Spec-Driven Development: [dominicode.com/spec-driven-development](https://dominicode.com/spec-driven-development)
+- Site: [dominicode.com](https://dominicode.com)
+- Template Spec-Driven Development: [dominicode.com/spec-driven-development](https://dominicode.com/spec-driven-development)
 
 ---
 

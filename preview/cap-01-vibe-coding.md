@@ -1,185 +1,185 @@
-# Capítulo 1: Vibe coding: funciona hasta que no funciona
+# Capítulo 1: Vibe coding: funciona até que não funciona
 
-> Este es un capítulo de muestra del libro **[Spec-Driven Development: Construye con IA sin Perder el Control](https://leanpub.com/sdd-spec-driven-development)** — de Bezael Pérez (DominiCode).
-
----
-
-La primera vez que le pediste a una IA que te escribiera código, pasó algo raro.
-
-Funcionó.
-
-No a medias. No con errores raros que tardas horas en depurar. Funcionó de verdad. Pegaste el resultado, lo ejecutaste, y ahí estaba: haciendo exactamente lo que pediste.
-
-Ese momento cambia algo en tu cabeza.
-
-Porque llevas años programando con el mismo ritual: buscar en Stack Overflow, leer documentación que nadie actualiza, copiar un snippet que casi encaja pero no del todo, adaptarlo, romper algo, arreglarlo, romper otra cosa. Horas para lo que debería ser trivial.
-
-Y de repente tienes una herramienta que lee tu mente.
-
-Lo que vino después lo conoces. Empezaste a pedir más. Funcionalidades completas. Módulos enteros. Refactorizaciones que te daban pereza. Y el agente las hacía. Con una velocidad que todavía te parece irreal.
-
-Eso tiene un nombre: vibe coding.
-
-Lo acuñó Andrej Karpathy en 2025. La idea es simple: describes lo que quieres, el agente lo construye, tú revisas el resultado a ojo. Sin especificar demasiado. Sin planificar demasiado. Sin documentar nada. Confías en el modelo y en tu instinto.
-
-Y funciona.
-
-El problema es cuándo deja de funcionar.
+> Este é um capítulo de amostra do livro **[Spec-Driven Development: Construa com IA sem Perder o Controle](https://leanpub.com/sdd-spec-driven-development)** — de Bezael Pérez (DominiCode).
 
 ---
 
-## El proyecto que va bien hasta que no va bien
+A primeira vez que você pediu a uma IA que escrevesse código para você, aconteceu algo estranho.
 
-Imagina que estás construyendo una aplicación web. Algo razonable: autenticación, un dashboard, conexión a una API externa, algo de lógica de negocio.
+Funcionou.
 
-Las primeras dos semanas son mágicas.
+Não pela metade. Não com erros esquisitos que você leva horas para depurar. Funcionou de verdade. Você colou o resultado, executou, e lá estava: fazendo exatamente o que você pediu.
 
-Cada sesión con el agente produce código real. Ves el proyecto crecer. Lo que antes te llevaba días, ahora lo tienes en horas. Piensas: esto es el futuro.
+Esse momento muda algo na sua cabeça.
 
-Tercera semana.
+Porque você passou anos programando com o mesmo ritual: buscar no Stack Overflow, ler documentação que ninguém atualiza, copiar um snippet que quase encaixa mas não totalmente, adaptá-lo, quebrar algo, consertar, quebrar outra coisa. Horas para o que deveria ser trivial.
 
-Pides un cambio en el módulo de autenticación. El agente lo hace. Pero algo en el dashboard deja de funcionar. Lo arreglas. Ahora hay un error en la API. Lo arreglas. Aparece otro en un sitio distinto.
+E de repente você tem uma ferramenta que lê a sua mente.
 
-No es un bug. Es una cadena.
+O que veio depois você conhece. Você começou a pedir mais. Funcionalidades completas. Módulos inteiros. Refatorações que davam preguiça. E o agente as fazia. Com uma velocidade que ainda te parece irreal.
 
-Cuarta semana.
+Isso tem um nome: vibe coding.
 
-Preguntas al agente por qué eligió cierta arquitectura en el módulo de pagos. No lo recuerda. Cada sesión empieza desde cero. Las decisiones que tomaste hace diez días no existen para él.
+Foi cunhado por Andrej Karpathy em 2025. A ideia é simples: você descreve o que quer, o agente constrói, você revisa o resultado no olho. Sem especificar demais. Sem planejar demais. Sem documentar nada. Você confia no modelo e no seu instinto.
 
-Le pides que añada una funcionalidad nueva. La añade. Pero contradice algo que ya habíais decidido. El agente no lo sabe. Tú sí lo sabes, pero ya no tienes claro dónde está escrito.
+E funciona.
+
+O problema é quando deixa de funcionar.
+
+---
+
+## O projeto que vai bem até que não vai bem
+
+Imagine que você está construindo uma aplicação web. Algo razoável: autenticação, um dashboard, conexão a uma API externa, alguma lógica de negócio.
+
+As primeiras duas semanas são mágicas.
+
+Cada sessão com o agente produz código real. Você vê o projeto crescer. O que antes levava dias, agora você tem em horas. Você pensa: isto é o futuro.
+
+Terceira semana.
+
+Você pede uma mudança no módulo de autenticação. O agente faz. Mas algo no dashboard deixa de funcionar. Você conserta. Agora há um erro na API. Você conserta. Aparece outro em um lugar diferente.
+
+Não é um bug. É uma cadeia.
+
+Quarta semana.
+
+Você pergunta ao agente por que ele escolheu certa arquitetura no módulo de pagamentos. Ele não lembra. Cada sessão começa do zero. As decisões que você tomou dez dias atrás não existem para ele.
+
+Você pede que adicione uma funcionalidade nova. Ele adiciona. Mas contradiz algo que vocês já tinham decidido. O agente não sabe. Você sabe, mas já não tem certeza de onde isso está escrito.
 
 Quinta semana.
 
-El proyecto tiene cuarenta archivos. El agente empieza a alucinar dependencias que no existen. Propone soluciones que asumen una arquitectura distinta a la que tienes. Cada prompt necesita más contexto para que entienda qué está pasando.
+O projeto tem quarenta arquivos. O agente começa a alucinar dependências que não existem. Propõe soluções que assumem uma arquitetura diferente da que você tem. Cada prompt precisa de mais contexto para que ele entenda o que está acontecendo.
 
-Lo que antes tardabas una hora, ahora tarda tres.
+O que antes levava uma hora, agora leva três.
 
-Y lo más frustrante: el código funciona. Pero solo tú sabes por qué está así. Y ni siquiera estás seguro de acordarte de todo.
-
----
-
-## Los tres síntomas
-
-No todos los proyectos mueren igual. Pero el vibe coding que se sale de control tiene tres síntomas casi universales.
-
-**El primero: el agente contradice al agente.**
-
-Le pides algo hoy y lo hace de una manera. Se lo pides mañana, con otro contexto, y lo hace diferente. No porque haya cambiado el modelo. Porque no hay nada que ancle sus decisiones. Cada sesión es una hoja en blanco.
-
-El resultado es un código que parece escrito por cinco personas distintas que nunca hablaron entre sí.
-
-**El segundo: tú eres el único que sabe qué pasa.**
-
-Todo el conocimiento del proyecto vive en tu cabeza. Por qué decidiste usar esa librería y no otra. Por qué el módulo de usuarios está separado así. Por qué hay ese workaround en la función de exportación.
-
-Eso no es un problema hasta que te lo preguntan. O hasta que tú mismo te lo preguntas tres semanas después y no recuerdas la respuesta.
-
-**El tercero: el contexto se come las sesiones.**
-
-Cuando el proyecto era pequeño, el agente lo entendía todo. Ahora tienes que explicarle cada vez qué existe, cómo está estructurado, qué ya intentaste, qué no debes tocar.
-
-Pasas más tiempo preparando el contexto que recibiendo código útil.
-
-Si reconoces alguno de estos tres síntomas, no estás haciendo las cosas mal. Estás llegando al límite natural de una forma de trabajar que no estaba diseñada para crecer.
+E o mais frustrante: o código funciona. Mas só você sabe por que está assim. E nem tem certeza de lembrar de tudo.
 
 ---
 
-## Por qué pasa esto
+## Os três sintomas
 
-El vibe coding tiene un problema de raíz.
+Nem todos os projetos morrem igual. Mas o vibe coding que sai de controle tem três sintomas quase universais.
 
-No hay artefacto de referencia.
+**O primeiro: o agente contradiz o agente.**
 
-En el desarrollo tradicional, cuando alguien del equipo no sabe qué hace una función, puede leer el código. Cuando no entiende por qué se eligió cierta arquitectura, puede leer los commits, las decisiones técnicas documentadas, los comentarios.
+Você pede algo hoje e ele faz de um jeito. Você pede amanhã, com outro contexto, e ele faz diferente. Não porque o modelo mudou. Porque não há nada que ancore as decisões dele. Cada sessão é uma folha em branco.
 
-El código es feo, pero es la verdad.
+O resultado é um código que parece escrito por cinco pessoas diferentes que nunca conversaram entre si.
 
-Con vibe coding, tienes código pero no tienes contexto. Tienes resultados pero no tienes decisiones. El agente produce, tú aceptas, y nadie escribe en ningún sitio por qué las cosas son como son.
+**O segundo: você é o único que sabe o que acontece.**
 
-Cuando el proyecto es pequeño, eso no importa. Caben todo en la cabeza: el tuyo y el del agente.
+Todo o conhecimento do projeto vive na sua cabeça. Por que você decidiu usar aquela biblioteca e não outra. Por que o módulo de usuários está separado assim. Por que há aquele workaround na função de exportação.
 
-Cuando crece, todo se derrumba.
+Isso não é um problema até que te perguntem. Ou até que você mesmo se pergunte três semanas depois e não lembre da resposta.
 
-Porque el agente no tiene memoria entre sesiones. Cada vez que abres una conversación nueva, empieza de cero. Lo que construyó ayer no forma parte de su conocimiento hoy. Tienes que contárselo. Y si no tienes dónde buscarlo, se lo inventas. O lo omites. Y él rellena los huecos con sus mejores suposiciones.
+**O terceiro: o contexto devora as sessões.**
 
-Sus mejores suposiciones son buenas. Pero no son las tuyas.
+Quando o projeto era pequeno, o agente entendia tudo. Agora você tem que explicar cada vez o que existe, como está estruturado, o que você já tentou, o que não deve tocar.
 
----
+Você passa mais tempo preparando o contexto do que recebendo código útil.
 
-## El error que casi todo el mundo comete
-
-Cuando el proyecto empieza a dar problemas, la reacción habitual es una de estas dos:
-
-La primera: intentar escribir prompts más largos y detallados. Explicarle al agente todo el contexto en cada sesión. Resultado: sesiones que tardan el doble y un agente que sigue sin entender del todo.
-
-La segunda: rendirse y volver a programar a mano. "La IA no sirve para proyectos grandes." Resultado: pierdes la velocidad que habías ganado y no resuelves el problema de fondo.
-
-Ninguna de las dos es la respuesta.
-
-El problema no es el agente. El problema es que no tienes un artefacto que le diga, en cualquier momento, qué se está construyendo, por qué, y qué está permitido y qué no.
-
-El agente es bueno ejecutando instrucciones claras.
-
-Lo que falta son las instrucciones claras.
+Se você reconhece algum desses três sintomas, não está fazendo as coisas erradas. Você está chegando ao limite natural de uma forma de trabalhar que não foi projetada para crescer.
 
 ---
 
-## No es un problema de IA
+## Por que isso acontece
 
-Antes de que existiera la IA generativa, los equipos de software tenían exactamente el mismo problema.
+O vibe coding tem um problema de raiz.
 
-Un desarrollador nuevo entra al proyecto. Nadie le explica nada. El código está ahí, pero las decisiones detrás del código no están en ningún sitio. Empieza a hacer cambios que tienen sentido por separado pero rompen cosas que no debería romper.
+Não há artefato de referência.
 
-¿La solución? Documentación. Especificaciones. Decisiones de arquitectura escritas. Criterios de aceptación.
+No desenvolvimento tradicional, quando alguém da equipe não sabe o que uma função faz, pode ler o código. Quando não entende por que certa arquitetura foi escolhida, pode ler os commits, as decisões técnicas documentadas, os comentários.
 
-No porque los desarrolladores sean malos. Sino porque los proyectos complejos necesitan un artefacto de referencia que exista fuera de las cabezas de quienes los construyen.
+O código é feio, mas é a verdade.
 
-Con la IA, el problema es idéntico. Solo que más rápido.
+Com vibe coding, você tem código mas não tem contexto. Você tem resultados mas não tem decisões. O agente produz, você aceita, e ninguém escreve em lugar nenhum por que as coisas são como são.
 
-El agente puede construir en horas lo que antes tardaba días. Pero si no hay un artefacto de referencia, los errores también se acumulan más rápido. El caos llega antes.
+Quando o projeto é pequeno, isso não importa. Cabe tudo na cabeça: a sua e a do agente.
 
-La solución no es menos IA.
+Quando cresce, tudo desmorona.
 
-Es más estructura.
+Porque o agente não tem memória entre sessões. Cada vez que você abre uma conversa nova, ele começa do zero. O que construiu ontem não faz parte do conhecimento dele hoje. Você tem que contar. E se não tem onde procurar, você inventa. Ou omite. E ele preenche as lacunas com suas melhores suposições.
 
----
-
-## Lo que viene a continuación
-
-Este libro trata de esa estructura.
-
-Se llama Spec-Driven Development. SDD para abreviar.
-
-No es una metodología compleja. No necesitas certificaciones ni consultores. No es lo contrario del vibe coding: es el upgrade.
-
-La idea central es simple: antes de que el agente escriba una sola línea de código, existe un documento que describe qué se va a construir, por qué, y qué tiene que ser verdad cuando esté terminado.
-
-Ese documento es la spec.
-
-La spec es el artefacto de referencia que le faltaba a tu proyecto.
-
-Con ella, el agente no rellena huecos. Ejecuta instrucciones. Y cuando termina, puedes verificar si lo que hizo coincide con lo que pediste.
-
-No es volver al pasado. Es usar la IA como lo que es: una herramienta extraordinaria para ejecutar. No para decidir.
-
-Las decisiones las tomas tú. Escritas. Antes.
-
-Eso cambia todo.
+Suas melhores suposições são boas. Mas não são as suas.
 
 ---
 
-## Sigue leyendo
+## O erro que quase todo mundo comete
 
-El capítulo 1 describe el problema. Los siguientes 12 capítulos son el método completo.
+Quando o projeto começa a dar problemas, a reação habitual é uma destas duas:
 
-**Capítulo 2:** Qué es SDD (y qué no es) — la definición exacta, de dónde viene, y por qué ahora.
+A primeira: tentar escrever prompts mais longos e detalhados. Explicar ao agente todo o contexto em cada sessão. Resultado: sessões que levam o dobro e um agente que continua sem entender totalmente.
 
-**Capítulo 3:** La spec como artefacto primario — qué tiene, qué no tiene, y cómo escribirla en menos de una hora.
+A segunda: desistir e voltar a programar na mão. "A IA não serve para projetos grandes." Resultado: você perde a velocidade que tinha ganhado e não resolve o problema de fundo.
 
-**[Consigue el libro completo → leanpub.com/sdd-spec-driven-development](https://leanpub.com/sdd-spec-driven-development)**
+Nenhuma das duas é a resposta.
 
-_13 capítulos. Las 7 fases del desarrollo con IA. Las plantillas listas para usar._
+O problema não é o agente. O problema é que você não tem um artefato que lhe diga, a qualquer momento, o que está sendo construído, por quê, e o que é permitido e o que não é.
+
+O agente é bom em executar instruções claras.
+
+O que falta são as instruções claras.
 
 ---
 
-*[← Volver al índice de capítulos](../README.md)*
+## Não é um problema de IA
+
+Antes de existir a IA generativa, as equipes de software tinham exatamente o mesmo problema.
+
+Um desenvolvedor novo entra no projeto. Ninguém explica nada a ele. O código está ali, mas as decisões por trás do código não estão em lugar nenhum. Ele começa a fazer mudanças que fazem sentido isoladamente mas quebram coisas que não deveria quebrar.
+
+A solução? Documentação. Especificações. Decisões de arquitetura escritas. Critérios de aceitação.
+
+Não porque os desenvolvedores sejam ruins. Mas porque projetos complexos precisam de um artefato de referência que exista fora das cabeças de quem os constrói.
+
+Com a IA, o problema é idêntico. Só que mais rápido.
+
+O agente consegue construir em horas o que antes levava dias. Mas se não há um artefato de referência, os erros também se acumulam mais rápido. O caos chega antes.
+
+A solução não é menos IA.
+
+É mais estrutura.
+
+---
+
+## O que vem a seguir
+
+Este livro trata dessa estrutura.
+
+Ela se chama Spec-Driven Development. SDD para abreviar.
+
+Não é uma metodologia complexa. Você não precisa de certificações nem consultores. Não é o contrário do vibe coding: é o upgrade.
+
+A ideia central é simples: antes de o agente escrever uma única linha de código, existe um documento que descreve o que vai ser construído, por quê, e o que precisa ser verdade quando estiver terminado.
+
+Esse documento é a spec.
+
+A spec é o artefato de referência que faltava no seu projeto.
+
+Com ela, o agente não preenche lacunas. Ele executa instruções. E quando termina, você pode verificar se o que ele fez coincide com o que você pediu.
+
+Não é voltar ao passado. É usar a IA pelo que ela é: uma ferramenta extraordinária para executar. Não para decidir.
+
+As decisões você toma. Escritas. Antes.
+
+Isso muda tudo.
+
+---
+
+## Continue lendo
+
+O capítulo 1 descreve o problema. Os 12 capítulos seguintes são o método completo.
+
+**Capítulo 2:** O que é SDD (e o que não é) — a definição exata, de onde vem, e por que agora.
+
+**Capítulo 3:** A spec como artefato primário — o que tem, o que não tem, e como escrevê-la em menos de uma hora.
+
+**[Adquira o livro completo → leanpub.com/sdd-spec-driven-development](https://leanpub.com/sdd-spec-driven-development)**
+
+_13 capítulos. As 7 fases do desenvolvimento com IA. Os templates prontos para usar._
+
+---
+
+*[← Voltar ao índice de capítulos](../README.md)*
